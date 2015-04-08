@@ -4,11 +4,11 @@ You can find the api's:
 
 [Mole Api](https://github.com/slavik57/moqjs/wiki/Mole-Api)
 
-[FunctionSetup Api](https://github.com/slavik57/moqjs/wiki/Function-Setup-Api)
+[How to setup properties or functions](https://github.com/slavik57/moqjs/wiki/Function-Setup-Api)
 
-[Matching arguments Api](https://github.com/slavik57/moqjs/wiki/It-Api)
+[How to match arguments](https://github.com/slavik57/moqjs/wiki/It-Api)
 
-[Verification Api](https://github.com/slavik57/moqjs/wiki/Times-Api)
+[How to verify properties/function calls](https://github.com/slavik57/moqjs/wiki/Times-Api)
 
 ## Methods
 
