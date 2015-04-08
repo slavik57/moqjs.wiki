@@ -57,6 +57,10 @@ mole.isStrict = true; // false by default
 mole.callBase = true; // true by default.
 mole.callBase = false; // no setup => does not throw error. Simply does nothing
 
-
+// Set recursive mole (mole will be created for the return value)
+mole.moleReturnValue = true; // false by default
+var result = foo.doSomething();
+var resultMole = Mole.findMoleByObject(result);
+resultMole.setup(....)
 
 ```
