@@ -11,8 +11,11 @@ mole.setup(x => x.doSomething(It.IsAny(String)))
 		.returns((s: string) => s + '!!!');
 
 // throwing when invoked
-mole.setup(foo => foo.doSomething("reset")).throws('invalid operation');
-mole.setup(foo => foo.doSomething("")).throws({ error: 'the argument cant be empty string'});
+mole.setup(foo => foo.doSomething("reset"))
+    .throws('invalid operation');
+
+mole.setup(foo => foo.doSomething(""))
+    .throws({ error: 'the argument cant be empty string'});
 
 // lazy evaluating return value
 mole.setup(foo => foo.getCount()).lazyReturns(() => count);
