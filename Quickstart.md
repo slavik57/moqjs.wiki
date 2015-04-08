@@ -2,13 +2,13 @@ MoqJQ is intended to be simple to use, strong typed and minimalistic. Based on t
 
 You can find the api's:
 
-[Mole Api](https://github.com/slavik57/moqjs/wiki/MoleApi)
+[Mole Api](https://github.com/slavik57/moqjs/wiki/Mole-Api)
 
-[FunctionSetup Api](https://github.com/slavik57/moqjs/wiki/FunctionSetupApi)
+[FunctionSetup Api](https://github.com/slavik57/moqjs/wiki/Function-Setup-Api)
 
-[Matching arguments Api](https://github.com/slavik57/moqjs/wiki/ItApi)
+[Matching arguments Api](https://github.com/slavik57/moqjs/wiki/It-Api)
 
-[Verification Api](https://github.com/slavik57/moqjs/wiki/TimesApi)
+[Verification Api](https://github.com/slavik57/moqjs/wiki/Times-Api)
 
 ## Methods
 
