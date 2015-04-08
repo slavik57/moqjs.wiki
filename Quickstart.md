@@ -102,10 +102,10 @@ mole.verify(foo => foo.name = It.is(() => true));
 mole.verify(foo => foo.name ="foo");
 
 // Verify setter with an argument matcher
-mock.verify(foo => foo.value = It.isInRange(1, 5));
+mole.verify(foo => foo.value = It.isInRange(1, 5));
 ```
 
-## Customizing Mock Behavior
+## Customizing Mole Behavior
 
 * Make mole behave by raising exceptions for anything that doesn't have a corresponding expectation: a "Strict" mole; 
 	  mole.isStrict = true;
