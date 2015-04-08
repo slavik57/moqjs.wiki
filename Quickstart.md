@@ -121,7 +121,8 @@ mole.verify(foo => foo.value = It.isInRange(1, 5));
   ```javascript
   mole.setupPrivate("Execute").returns(5);
   
-  // if you need argument matching, you can pass them after the function/property name
+  // if you need argument matching, you can pass them 
+  // after the function/property name
   mole.setup("Execute",5, It.isAny(String), 'some third value')
       .returns(true);
   ```
@@ -136,5 +137,6 @@ fooMole.setup(f => f.submit()).returns(true);
 
 
 // custom matchers
-mole.setup(foo => foo.Submit(It.is((s: string) => !s && s.length > 100))).throws('too long string');
+mole.setup(foo => foo.Submit(It.is((s: string) => !s && s.length > 100)))
+    .throws('too long string');
 ```
