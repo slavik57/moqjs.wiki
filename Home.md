@@ -1,1 +1,1 @@
-Welcome to the moqjs wiki!
+Check out the [QuickStart](https://github.com/slavik57/moqjs/wiki/Quickstart)
